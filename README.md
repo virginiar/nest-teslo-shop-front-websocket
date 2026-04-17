@@ -1,6 +1,6 @@
 # Descripción
 
-Frontend para probar las funcionalidades de websockets de la API REST Teslo-Shop con [Nest](https://github.com/nestjs/nest), basado en el curso de "Nest Desarrollo Backend escalable con Node" de [DevTalles](https://cursos.devtalles.com/) en Udemy.
+Cliente para probar las funcionalidades de websockets de la API REST Teslo-Shop con [Nest](https://github.com/nestjs/nest), basado en el curso de "Nest Desarrollo Backend escalable con Node" de [DevTalles](https://cursos.devtalles.com/) en Udemy.
 
 Se trata de un proyecto creado con Vite usando Vanilla TypeScript.
 
@@ -19,4 +19,11 @@ $ npm install
 ```bash
 # desarrollo
 $ npm run dev
+```
+
+## Librerías necesarias
+Para la gestión del cliente websocket:
+
+```bash
+$ npm install socket.io-client
 ```
